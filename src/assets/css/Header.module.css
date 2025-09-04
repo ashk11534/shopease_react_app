@@ -1,0 +1,31 @@
+.header{
+    background-color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    text-decoration: none;
+    outline: none;
+    color: #333;
+}
+
+.searchInput{
+    border: none;
+    outline: none;
+    background-color: #F6F8F8;
+    padding: 10px 25px;
+    font-size: 15px;
+    border-radius: 5px;
+    flex: 0.7;
+}
+
+.cartBtn{
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    text-decoration: none;
+    color: #333;
+}

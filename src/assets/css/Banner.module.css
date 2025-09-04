@@ -1,0 +1,19 @@
+.banner{
+    background-color: #3161F5;
+    color: #fff;
+    padding: 90px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.shopNowBtn{
+    border: none;
+    outline: none;
+    color: #3161F5;
+    padding: 5px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500
+}
